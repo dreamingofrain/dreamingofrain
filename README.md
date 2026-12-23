@@ -8,7 +8,7 @@
 </div>
 
 
-[strawpage](https://artificialrain.straw.page/) ♡ [atabook](https://dreamingdreame.atabook.org/) ♡ [pronouns page](https://pronouns.cc/@dreamingofrain)
+remaking strawpage and ata ♡ [pronouns page](https://pronouns.cc/@dreamingofrain)
 
 ; semi-inactive on pt
 </div>
