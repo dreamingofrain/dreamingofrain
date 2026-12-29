@@ -8,7 +8,7 @@
 </div>
 
 
-remaking strawpage and ata ♡ [pronouns page](https://pronouns.cc/@dreamingofrain)
+remaking strawpage ♡ [ata](https://dreamingdreame.atabook.org/) ♡ [pronouns page](https://pronouns.cc/@dreamingofrain)
 
 ; semi-inactive on pt
 </div>
